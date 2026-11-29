@@ -1,19 +1,19 @@
 {
   "username": "CameronMc12",
-  "generated_at": "2026-11-28T14:15:29Z",
+  "generated_at": "2026-11-29T14:18:12Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 8252,
-  "active_days": 264,
-  "active_ratio": 0.7116,
-  "avg_per_active_day": 31.3,
-  "last_30_total": 1246,
+  "total_contributions": 8249,
+  "active_days": 261,
+  "active_ratio": 0.7151,
+  "avg_per_active_day": 31.6,
+  "last_30_total": 1199,
   "current_streak": {
-    "length": 19,
+    "length": 20,
     "start": "2026-11-09",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
     "length": 76,
@@ -27,17 +27,17 @@
   "busiest_weekday": "Wed",
   "by_weekday": [
     111,
-    1366,
+    1365,
     1602,
-    1695,
-    1669,
-    1687,
-    122
+    1694,
+    1668,
+    1686,
+    123
   ],
   "monthly": [
     {
       "month": "2025-11",
-      "total": 4
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -85,38 +85,10 @@
     },
     {
       "month": "2026-11",
-      "total": 1197
+      "total": 1198
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1571,6 +1543,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
