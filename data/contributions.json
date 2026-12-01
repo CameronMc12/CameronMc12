@@ -1,19 +1,19 @@
 {
   "username": "CameronMc12",
-  "generated_at": "2026-11-30T16:58:46Z",
+  "generated_at": "2026-12-01T23:55:45Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "total_contributions": 8250,
-  "active_days": 262,
-  "active_ratio": 0.7158,
-  "avg_per_active_day": 31.5,
+  "total_contributions": 8251,
+  "active_days": 263,
+  "active_ratio": 0.7166,
+  "avg_per_active_day": 31.4,
   "last_30_total": 1199,
   "current_streak": {
-    "length": 21,
+    "length": 22,
     "start": "2026-11-09",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "longest_streak": {
     "length": 76,
@@ -27,7 +27,7 @@
   "busiest_weekday": "Wed",
   "by_weekday": [
     112,
-    1365,
+    1366,
     1602,
     1694,
     1668,
@@ -85,7 +85,11 @@
     },
     {
       "month": "2026-11",
-      "total": 1199
+      "total": 1200
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1551,6 +1555,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
