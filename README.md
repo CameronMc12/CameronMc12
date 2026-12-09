@@ -14,9 +14,8 @@
 -->
 
 <img src="./assets/01-hero.svg" width="846" align="top" alt="Matrix digital rain over the name Cameron McAllister — builder, South Africa, remote"><br>
-<img src="./assets/02-about.svg" width="846" align="top" alt="Full stack engineer. I make AI do useful work, and make it look good while it does. Currently building AI products, ERP systems, a quant trading platform and open source libraries. Open to chatting about awesome projects.">
-
-<img src="./assets/04-commits.svg" width="846" alt="Contribution calendar for the last 365 days, refreshed daily">
+<img src="./assets/02-about.svg" width="846" align="top" alt="Full stack engineer. I make AI do useful work, and make it look good while it does. Currently building AI products, ERP systems, a quant trading platform and open source libraries. Open to chatting about awesome projects."><br>
+<img src="./assets/04-stats.svg" width="846" align="top" alt="Stats: lifetime contributions with a twelve month calendar, repositories public and private, code time, shipping streaks, languages and shipping velocity. Refreshed daily.">
 
 <img src="./assets/05-stack.svg" width="846" alt="Language mix across 29 repositories: TypeScript 63%, Python 21%, JavaScript 6%, Astro 5%, Svelte 4%">
 

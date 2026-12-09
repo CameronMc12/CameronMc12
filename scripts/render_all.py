@@ -11,7 +11,8 @@ STEPS = [
     "render_hero.py",       # 01
     "render_about.py",      # 02
     # render_projects.py (03) retired 2026-12-09: the About band carries "Currently building"
-    "render_heatmap.py",    # 04
+    "render_stats.py",      # 04 stats band (replaced the bare calendar 2026-12-09)
+    "render_heatmap.py",    # old 04, kept rendering but no longer in the README
     "render_stack.py",      # 05
     "render_momentum.py",   # 06
     "render_hours.py",      # 07

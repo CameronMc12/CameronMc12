@@ -44,6 +44,7 @@ jobs:
       # committed.
       - name: Re-ink the live sections
         run: |
+          python scripts/render_stats.py
           python scripts/render_heatmap.py
           python scripts/render_momentum.py
           python scripts/render_week.py
@@ -53,6 +54,7 @@ jobs:
           commit_message: "chore: refresh contribution sections [skip ci]"
           file_pattern: >-
             data/contributions.json
+            assets/04-stats.svg
             assets/04-commits.svg
             assets/06-momentum.svg
             assets/08-week.svg

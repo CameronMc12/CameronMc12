@@ -23,7 +23,7 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 SRC = os.path.join(HERE, "about")
 OUT = os.path.join(ROOT, "assets", "02-about.svg")
 
-W, H = 846, 496
+W, H = 846, 476
 
 
 def font(name: str) -> str:
