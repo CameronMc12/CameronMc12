@@ -13,9 +13,8 @@
   Grammar:  DESIGN.md      Contract: docs/03-pages/profile.md
 -->
 
-<img src="./assets/01-hero.svg" width="846" alt="Matrix digital rain over the name Cameron McAllister — builder, South Africa, remote">
-
-<img src="./assets/02-about.svg" width="846" alt="Web and app designer. I design the thing, build it, and run the ads that sell it.">
+<img src="./assets/01-hero.svg" width="846" align="top" alt="Matrix digital rain over the name Cameron McAllister — builder, South Africa, remote"><br>
+<img src="./assets/02-about.svg" width="846" align="top" alt="Full stack engineer. I make AI do useful work, and make it look good while it does. Currently building AI products, ERP systems, a quant trading platform and open source libraries. Open to chatting about awesome projects.">
 
 <img src="./assets/03-projects.svg" width="846" alt="Building: Krevio, a work OS at ClickUp parity; New Money, a quant terminal; Float, a finance OS">
 
