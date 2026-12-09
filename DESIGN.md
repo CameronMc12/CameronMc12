@@ -139,3 +139,4 @@ Contrast is spent, not sprayed. At most ONE thing per section gets full phosphor
   between 08:00 and 18:00, peak at midday, nothing after 21:00. The measurement
   rewrote the section.
 - 2026-12-09: About band (S2) rebuilt as the 5C triptych picked on the board. It is HTML in a foreignObject with an embedded Instrument Serif subset (OFL). The tool rows, the network pulses and the globe loop forever by his request: the one ruled exception to play once and freeze. The Matrix rain stays in the hero only. Hero and About sit flush: both images use align="top" and share one line break in the README, so no gap.
+- 2026-12-09: Section 03 (Building: product names) removed from the README; the About band now carries what he is building. Renderer kept, not run.
