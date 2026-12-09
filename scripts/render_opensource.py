@@ -117,7 +117,9 @@ def main() -> None:
     readme = os.path.join(ROOT, "README.md")
     with open(readme) as f:
         text = f.read()
-    block = "<!-- os:start -->\n" + "\n".join(lines) + "\n<!-- os:end -->"
+    # markers stay inline: a line that STARTS with <!-- would open a new HTML
+    # block on GitHub and break the flush stack with a paragraph gap
+    block = "<!-- os:start -->" + "\n".join(lines) + "<!-- os:end -->"
     text = re.sub(r"<!-- os:start -->.*?<!-- os:end -->", lambda _: block, text, flags=re.S)
     with open(readme, "w") as f:
         f.write(text)
