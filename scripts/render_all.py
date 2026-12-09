@@ -7,18 +7,14 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Retired 2026-12-09 (scripts kept, not run): render_heatmap, render_stack, render_momentum,
+# render_hours, render_week, render_shipped, render_contact. Stats (S3) carries their job.
 STEPS = [
     "render_hero.py",       # 01
     "render_about.py",      # 02
     # render_projects.py (03) retired 2026-12-09: the About band carries "Currently building"
+    "render_opensource.py", # S4, also rewrites the README rows
     "render_stats.py",      # 04 stats band (replaced the bare calendar 2026-12-09)
-    "render_heatmap.py",    # old 04, kept rendering but no longer in the README
-    "render_stack.py",      # 05
-    "render_momentum.py",   # 06
-    "render_hours.py",      # 07
-    "render_week.py",       # 08
-    "render_shipped.py",    # 09
-    "render_contact.py",    # 10 + 12
     "render_buttons.py",    # btn-*
 ]
 

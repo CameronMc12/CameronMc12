@@ -1,0 +1,8 @@
+{
+ "_note": "Cleaner one line descriptions shown on the profile. Any public repo not listed here falls back to its GitHub description. Repos in hide never show.",
+ "descriptions": {
+  "feedback-capture": "Point at anything in your running app, say what is wrong, get the fix.",
+  "CameronMc12": "This profile: animated SVG sections, rebuilt daily by Actions."
+ },
+ "hide": []
+}

@@ -15,26 +15,18 @@
 
 <img src="./assets/01-hero.svg" width="846" align="top" alt="Matrix digital rain over the name Cameron McAllister — builder, South Africa, remote"><br>
 <img src="./assets/02-about.svg" width="846" align="top" alt="Full stack engineer. I make AI do useful work, and make it look good while it does. Currently building AI products, ERP systems, a quant trading platform and open source libraries. Open to chatting about awesome projects."><br>
-<img src="./assets/04-stats.svg" width="846" align="top" alt="Stats: lifetime contributions with a twelve month calendar, repositories public and private, code time, shipping streaks, languages and shipping velocity. Refreshed daily.">
-
-<img src="./assets/05-stack.svg" width="846" alt="Language mix across 29 repositories: TypeScript 63%, Python 21%, JavaScript 6%, Astro 5%, Svelte 4%">
-
-<img src="./assets/06-momentum.svg" width="846" alt="Monthly contribution totals climbing across the year">
-
-<img src="./assets/07-hours.svg" width="846" alt="Commits by hour of day: 93% between 08:00 and 18:00, peak at midday">
-
-<img src="./assets/08-week.svg" width="846" alt="Commits by weekday: Tuesday peaks, 97% lands Monday to Friday">
-
-<img src="./assets/09-shipped.svg" width="846" alt="What shipped over the last twelve months">
-
-<img src="./assets/10-contact.svg" width="846" alt="Taking on work — hello@krevio.co.za">
+<img src="./assets/04-stats.svg" width="846" align="top" alt="Stats: lifetime contributions with a twelve month calendar, repositories public and private, code time, shipping streaks, languages and shipping velocity. Refreshed daily."><br>
+<!-- os:start -->
+<img src="./assets/os-head.svg" width="846" align="top" alt="Open source projects"><br>
+<a href="https://github.com/CameronMc12/feedback-capture"><img src="./assets/os-row-feedback-capture.svg" width="846" align="top" alt="feedback-capture: Point at anything in your running app, say what is wrong, get the fix."></a><br>
+<a href="https://github.com/CameronMc12/CameronMc12"><img src="./assets/os-row-cameronmc12.svg" width="846" align="top" alt="CameronMc12: This profile: animated SVG sections, rebuilt daily by Actions."></a><br>
+<img src="./assets/os-foot.svg" width="846" align="top" alt="">
+<!-- os:end -->
 
 <a href="https://github.com/CameronMc12"><img src="./assets/btn-github.svg" height="46" alt="GitHub"></a>
 <a href="https://krevio.co.za"><img src="./assets/btn-website.svg" height="46" alt="Website"></a>
 <a href="https://linkedin.com/in/cameronmcallister"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
 <a href="https://x.com/cameronmcal"><img src="./assets/btn-x.svg" height="46" alt="X"></a>
 <a href="https://instagram.com/cameronmcal"><img src="./assets/btn-instagram.svg" height="46" alt="Instagram"></a>
-
-<img src="./assets/12-colophon.svg" width="846" alt="Generated SVG, no JavaScript, no third-party widgets">
 
 </div>
